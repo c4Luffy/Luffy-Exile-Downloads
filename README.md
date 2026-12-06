@@ -10,8 +10,6 @@ The official download and auto-update home for **Luffy Exile**, the helper app f
 
 Luffy Exile updates itself from this page, so you always run the latest version.
 
-This repository holds only the installer. The app's source code is private.
-
 ## ⚠️ Terms of use
 
 Luffy Exile is licensed, not sold. By downloading, installing or using it, you agree to these rules:
